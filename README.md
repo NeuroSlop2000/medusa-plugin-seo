@@ -22,6 +22,10 @@ SEO-плагин для Medusa v2: таблица slugs, автоматичес�
     npm install medusa-plugin-seo
     npx medusa db:migrate
 
+Или
+
+    npm install github:NeuroSlop2000/medusa-plugn-seo
+
 `medusa-config.ts`:
 
     plugins: [
