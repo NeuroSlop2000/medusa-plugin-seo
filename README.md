@@ -40,6 +40,7 @@ SEO-плагин для Medusa v2: таблица slugs, автоматичес�
     SEO_SEARCH_MIN_PRODUCTS      минимум товаров для страницы (3)
     SEO_SITEMAP_MAX_URLS         строк на файл (10000)
     SEO_SITEMAP_MAX_BYTES        лимит веса файла (20 МБ)
+    MEDUSA_URL                   URL на котором расположена Medusa и новые эндпоинты
 
 ## API
 
